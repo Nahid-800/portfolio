@@ -314,7 +314,7 @@ const Hero = () => {
                    
                   
                     <img 
-                        src="/Hero/Nahid.jpg" 
+                        src="/Hero/IMG-20261206-WA0062.jpg" 
                         alt="Nahid" 
                         loading="eager"
                         width={350}
